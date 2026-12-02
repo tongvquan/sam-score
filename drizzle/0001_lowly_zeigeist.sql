@@ -1,0 +1,1 @@
+ALTER TABLE "rooms" ADD COLUMN "name" text DEFAULT 'Phòng sâm' NOT NULL;

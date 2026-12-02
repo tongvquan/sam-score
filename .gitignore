@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# env example must be committed
+!.env.example
+
+# bundled migrate script (built inside Docker)
+scripts/migrate.cjs
